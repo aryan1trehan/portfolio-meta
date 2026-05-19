@@ -60,10 +60,34 @@ export default function Home() {
               ))}
             </div>
           </div>
+
           <div className="flex-1 relative hidden md:block">
             <SplineScene
               scene="https://prod.spline.design/kZDDjO5HuC9GJUM2/scene.splinecode"
               className="w-full h-full"
+            />
+
+            {/* ============================================
+                LOGO ON ROBOT CHEST — TUNE THESE 3 VALUES:
+                  top  → move UP (smaller %) or DOWN (bigger %)
+                  left → move LEFT (smaller %) or RIGHT (bigger %)
+                  width → make logo BIGGER or SMALLER (px)
+                ============================================ */}
+            <img
+              src="/enhanccee-logo.png"
+              alt="Enhanccee"
+              className="absolute pointer-events-none"
+              style={{
+                top: '47%',          // 🔺 UP/DOWN  — try 44% or 50%
+                left: '55%',         // 🔺 LEFT/RIGHT — try 52% or 58%
+                transform: 'translate(-50%, -50%)',
+                width: '110px',      // 🔺 SIZE — try 90px or 130px
+                height: 'auto',
+                filter: 'invert(1) brightness(1.2)',
+                mixBlendMode: 'screen',
+                opacity: 0.9,
+                zIndex: 10,
+              }}
             />
           </div>
         </div>
