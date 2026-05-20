@@ -78,10 +78,10 @@ export default function Home() {
               alt="Enhanccee"
               className="absolute pointer-events-none"
               style={{
-                top: '47%',          // 🔺 UP/DOWN  — try 44% or 50%
-                left: '55%',         // 🔺 LEFT/RIGHT — try 52% or 58%
+                top: '47%',
+                left: '48%',
                 transform: 'translate(-50%, -50%)',
-                width: '110px',      // 🔺 SIZE — try 90px or 130px
+                width: '110px',
                 height: 'auto',
                 filter: 'invert(1) brightness(1.2)',
                 mixBlendMode: 'screen',
