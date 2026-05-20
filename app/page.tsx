@@ -81,7 +81,7 @@ export default function Home() {
                 top: '47%',
                 left: '48%',
                 transform: 'translate(-50%, -50%)',
-                width: '110px',
+                width: '150px',
                 height: 'auto',
                 filter: 'invert(0)',
                 mixBlendMode: 'screen',
