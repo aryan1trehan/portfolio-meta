@@ -83,7 +83,7 @@ export default function Home() {
                 transform: 'translate(-50%, -50%)',
                 width: '110px',
                 height: 'auto',
-                filter: 'invert(1) brightness(1.2)',
+                filter: 'invert(0)',
                 mixBlendMode: 'screen',
                 opacity: 0.9,
                 zIndex: 10,
