@@ -27,7 +27,7 @@ export default function Home() {
 
         {/* Top-centre title */}
         <div className="absolute top-0 left-0 right-0 z-20 flex justify-center pt-6 pointer-events-none">
-          <p className="font-inter text-lg font-semibold uppercase tracking-[0.35em] text-[#CFC3B8]/70">
+          <p className="font-georgia text-[clamp(2.8rem,6vw,5rem)] font-normal leading-[1.1] text-[#CFC3B8]">
             Enhanccee <span className="text-[#FF6A00]">Meta Ads</span>
           </p>
         </div>
