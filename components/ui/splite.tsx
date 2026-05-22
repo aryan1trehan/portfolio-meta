@@ -7,14 +7,9 @@ interface SplineSceneProps {
 }
 export function SplineScene({ scene, className }: SplineSceneProps) {
   const handleLoad = useCallback((splineApp: any) => {
-    // Names to try hiding — check your Spline scene for the exact object name
-    const logoNames = ['Logo', 'logo', 'E', 'Enhanccee', 'ENHANCCEE', 'chest_logo', 'ChestLogo', 'Text']
-    for (const name of logoNames) {
-      const obj = splineApp.findObjectByName(name)
-      if (obj) {
-        obj.visible = false
-      }
-    }
+    // Log all object names to find the logo object
+    const allObjects = splineApp.getAllObjects()
+    console.log('Spline objects:', allObjects.map((o: any) => o.name))
   }, [])
 
   return (
