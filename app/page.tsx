@@ -67,28 +67,6 @@ export default function Home() {
               className="w-full h-full"
             />
 
-            {/* ============================================
-                LOGO ON ROBOT CHEST — TUNE THESE 3 VALUES:
-                  top  → move UP (smaller %) or DOWN (bigger %)
-                  left → move LEFT (smaller %) or RIGHT (bigger %)
-                  width → make logo BIGGER or SMALLER (px)
-                ============================================ */}
-            <img
-              src="/enhanccee-logo.png"
-              alt="Enhanccee"
-              className="absolute pointer-events-none"
-              style={{
-                top: '47%',
-                left: '48%',
-                transform: 'translate(-50%, -50%)',
-                width: '150px',
-                height: 'auto',
-                filter: 'invert(0)',
-                mixBlendMode: 'screen',
-                opacity: 0.9,
-                zIndex: 10,
-              }}
-            />
           </div>
         </div>
       </Card>
