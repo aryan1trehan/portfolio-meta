@@ -25,14 +25,15 @@ export default function Home() {
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
           style={{ backgroundImage: 'linear-gradient(45deg, #FF6A00 1px, transparent 1px), linear-gradient(-45deg, #FF6A00 1px, transparent 1px)', backgroundSize: '80px 80px' }} />
 
-        {/* Top-centre title */}
-        <div className="absolute top-0 left-0 right-0 z-20 flex justify-center pt-6 pointer-events-none">
-          <p className="font-georgia text-[clamp(2.8rem,6vw,5rem)] font-normal leading-[1.1] text-[#CFC3B8]">
-            Enhanccee <span className="text-[#FF6A00]">Meta Ads</span>
-          </p>
-        </div>
+        <div className="flex flex-col h-screen">
+          {/* Top-centre title — sits in flow, clears the fixed navbar */}
+          <div className="flex justify-center pt-24 pb-4 z-20 pointer-events-none">
+            <p className="font-georgia text-[clamp(2.8rem,6vw,5rem)] font-normal leading-[1.1] text-[#CFC3B8]">
+              Enhanccee <span className="text-[#FF6A00]">Meta Ads</span>
+            </p>
+          </div>
 
-        <div className="flex h-screen">
+          <div className="flex flex-1">
           <div className="flex-1 p-8 md:p-16 relative z-10 flex flex-col justify-center">
             {/* Eyebrow */}
             <p className="font-inter text-xs font-semibold uppercase tracking-[0.3em] text-[#FF6A00] mb-6">
@@ -74,6 +75,7 @@ export default function Home() {
               className="w-full h-full"
             />
 
+          </div>
           </div>
         </div>
       </Card>
