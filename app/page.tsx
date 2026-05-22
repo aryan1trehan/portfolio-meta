@@ -35,10 +35,6 @@ export default function Home() {
 
           <div className="flex flex-1">
           <div className="flex-1 p-8 md:p-16 relative z-10 flex flex-col justify-center">
-            {/* Eyebrow */}
-            <p className="font-inter text-xs font-semibold uppercase tracking-[0.3em] text-[#FF6A00] mb-6">
-              Performance · Precision · Global
-            </p>
             {/* H1 */}
             <h1 className="font-georgia text-[clamp(2.8rem,6vw,5rem)] font-normal leading-[1.1] text-[#CFC3B8] mb-6">
               We don&apos;t run ads.<br />
