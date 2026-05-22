@@ -25,6 +25,13 @@ export default function Home() {
         <div className="absolute inset-0 opacity-[0.03] pointer-events-none"
           style={{ backgroundImage: 'linear-gradient(45deg, #FF6A00 1px, transparent 1px), linear-gradient(-45deg, #FF6A00 1px, transparent 1px)', backgroundSize: '80px 80px' }} />
 
+        {/* Top-centre title */}
+        <div className="absolute top-0 left-0 right-0 z-20 flex justify-center pt-6 pointer-events-none">
+          <p className="font-inter text-xs font-semibold uppercase tracking-[0.35em] text-[#CFC3B8]/50">
+            Enhanccee <span className="text-[#FF6A00]">Meta Ads</span>
+          </p>
+        </div>
+
         <div className="flex h-screen">
           <div className="flex-1 p-8 md:p-16 relative z-10 flex flex-col justify-center">
             {/* Eyebrow */}
