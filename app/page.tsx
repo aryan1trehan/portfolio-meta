@@ -28,7 +28,7 @@ export default function Home() {
         <div className="flex flex-col h-screen">
           {/* Top-centre title — sits in flow, clears the fixed navbar */}
           <div className="flex justify-center pt-24 pb-4 z-20 pointer-events-none">
-            <p className="font-georgia text-[clamp(2.8rem,6vw,5rem)] font-normal leading-[1.1] text-[#CFC3B8]">
+            <p className="font-georgia text-[clamp(1.4rem,5.5vw,5rem)] font-normal leading-[1.1] text-[#CFC3B8]">
               Enhanccee <span className="text-[#FF6A00]">Meta Ads</span>
             </p>
           </div>
@@ -36,7 +36,7 @@ export default function Home() {
           <div className="flex flex-1">
           <div className="flex-1 p-8 md:p-16 relative z-10 flex flex-col justify-center">
             {/* H1 */}
-            <h1 className="font-georgia text-[clamp(2.8rem,6vw,5rem)] font-normal leading-[1.1] text-[#CFC3B8] mb-6">
+            <h1 className="font-georgia text-[clamp(1.8rem,5.5vw,5rem)] font-normal leading-[1.15] text-[#CFC3B8] mb-6 whitespace-nowrap">
               We don&apos;t run ads.<br />
               <span className="text-[#FF6A00]">We engineer <span className="font-brittany">growth.</span></span>
             </h1>
